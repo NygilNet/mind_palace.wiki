@@ -51,9 +51,9 @@
   * When I'm on the `/notes` page:
     * I can view ten of my most recently created notes.
 
-* As a logged in user, I want to be able to view a specific note and any tasks associated with it
+* As a logged in user, I want to be able to view a specific note
   * When I'm on the `/notes/:id` page:
-    * I can view the note I posted along with any tasks we have added to it.
+    * I can view the note I posted 
 
 ### Updating Notes
 
@@ -68,22 +68,22 @@
   * When I'm on the `/notes` or `/notes/:id` pages:
     * "Deleting" a note will send it to the trash folder, where you will be able to permanently delete the note after a confirmation or will be automatically deleted after 30 days.
 
-## Tasks
+## Notebooks
 
-### Create Tasks
+### Create Notebooks
 
-* As a logged in user, I want to be able to post new tasks.
-    * When I'm on the `/new-task` page:
-        * I can write and submit a new task
+* As a logged in user, I want to be able to post new notebooks.
+    * When I'm on the `/new-notebook` page:
+        * I can create and submit a new notebook.
 
-### Viewing Tasks
+### Viewing Notebooks
 
-* As a logged in user, I want to be able to view the tasks I have posted.
-    * When I'm on the `/tasks` or `/tasks/:id` page:
-        * I can view a list of tasks or a specific task that I have posted
+* As a logged in user, I want to be able to view the notebooks I have created.
+    * When I'm on the `/notebooks` or `/notebooks/:id` page:
+        * I can view a list of notebooks or a specific notebooks that I have posted
 
-### Deleting Tasks
+### Deleting Notebooks
 
-* As a logged in user, I want to be able to delete my task by clicking a Delete button associated with the task anywhere that task appears:
-    * When I'm on the `/tasks` or `/tasks/:id` page:
-        * I can click "Delete" to delete a task I have posted.
+* As a logged in user, I want to be able to delete my notebooks by clicking a Delete button associated with the notebook anywhere that notebook appears:
+    * When I'm on the `/notebooks` or `/notebooks/:id` page:
+        * I can click "Delete" to delete a notebook I have posted after a confirmation.
