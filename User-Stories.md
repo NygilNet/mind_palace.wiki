@@ -66,7 +66,7 @@
 
 * As a logged in user, I want to be able to delete my notes by clicking a Delete button associated with the note anywhere that note appears.
   * When I'm on the `/notes` or `/notes/:id` pages:
-    * I can click "Delete" to permanently delete a note I have posted.
+    * "Deleting" a note will send it to the trash folder, where you will be able to permanently delete the note after a confirmation or will be automatically deleted after 30 days.
 
 ## Tasks
 
