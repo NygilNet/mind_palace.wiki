@@ -35,8 +35,7 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-      * So that I can easily log out to keep my information secure.
+    * I can log out of my account and be redirected to the splash page.
 
 ## Notes
 
@@ -65,7 +64,7 @@
 
 ### Deleting Notes
 
-* As a logged in user, I want to be able to delete my notes by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
+* As a logged in user, I want to be able to delete my notes by clicking a Delete button associated with the note anywhere that note appears.
   * When I'm on the `/notes` or `/notes/:id` pages:
     * I can click "Delete" to permanently delete a note I have posted.
 
